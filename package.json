@@ -1,8 +1,16 @@
 {
   "name": "hakim-flow-ai",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "private": true,
-  "description": "Arabic AI video creation interface with a self-hosted ComfyUI backend connector",
-  "scripts": {"start": "node server.js"},
-  "dependencies": {"express": "^4.21.2", "multer": "^1.4.5-lts.1"}
+  "description": "Arabic AI studio with Gemini chat and optional ComfyUI video connector",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "multer": "^2.0.2"
+  }
 }
