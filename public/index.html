@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#10111b"><title>HAKIM FLOW AI</title>
+<link rel="manifest" href="/manifest.json"><link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header><div class="brand"><div class="logo">H</div><div><b>HAKIM FLOW AI</b><small>استوديو صناعة الفيديو بالذكاء الاصطناعي</small></div></div><span id="status" class="status">جارٍ فحص المحرك...</span></header>
+<main>
+<section class="hero"><p class="eyebrow">AI VIDEO STUDIO</p><h1>حوّل أفكارك إلى <em>مشاهد متحركة</em></h1><p>اكتب وصفك، أضف صورة مرجعية، ثم أرسل المهمة إلى محرك الفيديو المتصل.</p></section>
+<section class="workspace">
+<div class="panel">
+<div class="tabs"><button class="tab active" data-mode="text">نص إلى فيديو</button><button class="tab" data-mode="image">صورة إلى فيديو</button><button class="tab" data-mode="continue">إكمال فيديو</button></div>
+<label for="prompt">وصف المشهد</label>
+<textarea id="prompt" rows="5" placeholder="مثال: لقطة سينمائية لشارع هادئ في وهران ليلاً، حركة كاميرا بطيئة وإضاءة واقعية..."></textarea>
+<div class="upload" id="uploadBox"><input id="media" type="file" accept="image/*,video/*"><div class="upload-icon">＋</div><b id="uploadTitle">أضف صورة أو فيديو مرجعياً</b><small id="uploadHint">اختياري — حسب نوع النموذج المتصل</small></div>
+<div class="settings">
+<div><label for="ratio">نسبة العرض</label><select id="ratio"><option value="9:16">9:16 — عمودي</option><option value="16:9">16:9 — أفقي</option><option value="1:1">1:1 — مربع</option></select></div>
+<div><label for="duration">المدة المطلوبة</label><select id="duration"><option value="5">5 ثوانٍ</option><option value="10">10 ثوانٍ</option><option value="15">15 ثانية</option></select></div>
+</div>
+<div class="notice">تنبيه: المدة والمقاس ورفع الفيديو لا تُطبّق تلقائياً إلا إذا كان workflow المتصل يدعمها وتم ربط عقدها في الخادم.</div>
+<button id="generate" class="primary">✦ إنشاء الفيديو</button>
+<p id="result" class="result" role="status">جاهز لاستقبال وصفك.</p>
+</div>
+<aside class="side"><div class="side-head"><span>مساحة العمل</span><span class="dot"></span></div><div class="preview"><div class="play">▶</div><b>معاينة الفيديو</b><small>ستظهر النتائج بعد إتمام المهمة في محرك التوليد</small></div><div class="tips"><b>لنتيجة أفضل</b><ul><li>صف حركة الكاميرا والإضاءة.</li><li>اذكر تفاصيل الشخصية والملابس والمكان.</li><li>للاستمرارية، استخدم مرجعاً مناسباً وworkflow يدعم الفيديو.</li></ul></div></aside>
+</section>
+<footer>HAKIM FLOW AI · نسخة أولية قابلة للربط بمحرك مفتوح المصدر</footer>
+</main><script src="/app.js"></script>
+</body></html>
